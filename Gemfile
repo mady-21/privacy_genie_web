@@ -21,7 +21,7 @@ gem "tailwindcss-rails", "~> 4.7"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 gem "jbuilder"
 
-gem "json", "~> 2.0"
+gem "json", "~> 3.2"
 
 gem "faraday"
 
